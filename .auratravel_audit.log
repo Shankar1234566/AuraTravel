@@ -40,3 +40,4 @@
 [09-12-2026 10:04:10.27] Update 38 - feat(explore): add seasonal filter tags for coastal destinations (#38) 
 [09-12-2026 10:04:10.27] Update 39 - fix(responsive): prevent horizontal overflow on mobile timeline (#39) 
 [09-12-2026 10:04:10.27] Update 40 - feat(itinerary): refine multi-day trip planner state persistence (#40) 
+[09-12-2026 10:04:10.27] Update 41 - fix(booking): resolve timezone offset in flight departure cards (#41) 
