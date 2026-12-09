@@ -75,3 +75,4 @@
 [09-12-2026 10:04:10.27] Update 73 - perf(search): debounce autocomplete destination query handler (#73) 
 [09-12-2026 10:04:10.27] Update 74 - feat(maps): add route distance calculation helper for road trips (#74) 
 [09-12-2026 10:04:10.27] Update 75 - fix(auth): handle expired session token refresh on profile load (#75) 
+[09-12-2026 10:04:10.27] Update 76 - refactor(api): normalize hotel pricing currency formatting (#76) 
