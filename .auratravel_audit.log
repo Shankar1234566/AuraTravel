@@ -86,3 +86,4 @@
 [09-12-2026 10:04:10.27] Update 84 - feat(maps): add route distance calculation helper for road trips (#84) 
 [09-12-2026 10:04:10.27] Update 85 - fix(auth): handle expired session token refresh on profile load (#85) 
 [09-12-2026 10:04:10.27] Update 86 - refactor(api): normalize hotel pricing currency formatting (#86) 
+[09-12-2026 10:04:10.27] Update 87 - chore(deps): update travel icon assets and map markers (#87) 
