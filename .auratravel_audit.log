@@ -89,3 +89,4 @@
 [09-12-2026 10:04:10.27] Update 87 - chore(deps): update travel icon assets and map markers (#87) 
 [09-12-2026 10:04:10.27] Update 88 - feat(explore): add seasonal filter tags for coastal destinations (#88) 
 [09-12-2026 10:04:10.27] Update 89 - fix(responsive): prevent horizontal overflow on mobile timeline (#89) 
+[09-12-2026 10:04:10.27] Update 90 - feat(itinerary): refine multi-day trip planner state persistence (#90) 
