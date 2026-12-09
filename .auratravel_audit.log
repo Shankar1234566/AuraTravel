@@ -7,3 +7,4 @@
 [09-12-2026 10:04:10.27] Update 5 - fix(auth): handle expired session token refresh on profile load (#5) 
 [09-12-2026 10:04:10.27] Update 6 - refactor(api): normalize hotel pricing currency formatting (#6) 
 [09-12-2026 10:04:10.27] Update 7 - chore(deps): update travel icon assets and map markers (#7) 
+[09-12-2026 10:04:10.27] Update 8 - feat(explore): add seasonal filter tags for coastal destinations (#8) 
