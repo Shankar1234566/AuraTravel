@@ -94,3 +94,4 @@
 [09-12-2026 10:04:10.27] Update 92 - style(ui): adjust glassmorphism card contrast on destination view (#92) 
 [09-12-2026 10:04:10.27] Update 93 - perf(search): debounce autocomplete destination query handler (#93) 
 [09-12-2026 10:04:10.27] Update 94 - feat(maps): add route distance calculation helper for road trips (#94) 
+[09-12-2026 10:04:10.27] Update 95 - fix(auth): handle expired session token refresh on profile load (#95) 
