@@ -12,3 +12,4 @@
 [09-12-2026 10:04:10.27] Update 10 - feat(itinerary): refine multi-day trip planner state persistence (#10) 
 [09-12-2026 10:04:10.27] Update 11 - fix(booking): resolve timezone offset in flight departure cards (#11) 
 [09-12-2026 10:04:10.27] Update 12 - style(ui): adjust glassmorphism card contrast on destination view (#12) 
+[09-12-2026 10:04:10.27] Update 13 - perf(search): debounce autocomplete destination query handler (#13) 
