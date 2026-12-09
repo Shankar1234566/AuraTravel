@@ -73,3 +73,4 @@
 [09-12-2026 10:04:10.27] Update 71 - fix(booking): resolve timezone offset in flight departure cards (#71) 
 [09-12-2026 10:04:10.27] Update 72 - style(ui): adjust glassmorphism card contrast on destination view (#72) 
 [09-12-2026 10:04:10.27] Update 73 - perf(search): debounce autocomplete destination query handler (#73) 
+[09-12-2026 10:04:10.27] Update 74 - feat(maps): add route distance calculation helper for road trips (#74) 
