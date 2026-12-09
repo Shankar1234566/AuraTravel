@@ -51,3 +51,4 @@
 [09-12-2026 10:04:10.27] Update 49 - fix(responsive): prevent horizontal overflow on mobile timeline (#49) 
 [09-12-2026 10:04:10.27] Update 50 - feat(itinerary): refine multi-day trip planner state persistence (#50) 
 [09-12-2026 10:04:10.27] Update 51 - fix(booking): resolve timezone offset in flight departure cards (#51) 
+[09-12-2026 10:04:10.27] Update 52 - style(ui): adjust glassmorphism card contrast on destination view (#52) 
