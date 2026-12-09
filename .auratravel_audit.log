@@ -18,3 +18,4 @@
 [09-12-2026 10:04:10.27] Update 16 - refactor(api): normalize hotel pricing currency formatting (#16) 
 [09-12-2026 10:04:10.27] Update 17 - chore(deps): update travel icon assets and map markers (#17) 
 [09-12-2026 10:04:10.27] Update 18 - feat(explore): add seasonal filter tags for coastal destinations (#18) 
+[09-12-2026 10:04:10.27] Update 19 - fix(responsive): prevent horizontal overflow on mobile timeline (#19) 
